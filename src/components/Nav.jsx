@@ -20,6 +20,7 @@ export default function Nav(){
           <Link to="/about">About</Link>
           <Link to="/classes">Classes</Link>
           <Link to="/teachers">Teachers</Link>
+          <Link to="/opportunities">Opportunities</Link>
           <Link to="/contact">Contact</Link>
         </nav>
         <div className="md:hidden">{/* simple mobile nav placeholder */}
@@ -30,6 +31,7 @@ export default function Nav(){
               <Link to="/about">About</Link>
               <Link to="/classes">Classes</Link>
               <Link to="/teachers">Teachers</Link>
+              <Link to="/opportunities">Opportunities</Link>
               <Link to="/contact">Contact</Link>
             </div>
           </details>

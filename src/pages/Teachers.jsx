@@ -12,7 +12,14 @@ export default function Teachers(){
     <div>
       <h2 className="text-2xl font-semibold mb-4">Our Teachers</h2>
       <div className="grid md:grid-cols-3 gap-4">
-        {teachers.map((t, i)=> <TeacherCard key={i} {...t} />)}
+        {teachers.map((t, i)=> (
+          <TeacherCard
+            key={i}
+            {...t}
+            className="animate-fade-up transform transition-shadow hover:shadow-lg hover:scale-[1.02]"
+            style={{ animationDelay: `${i * 100}ms` }}
+          />
+        ))}
       </div>
     </div>
   )

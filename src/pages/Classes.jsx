@@ -13,7 +13,12 @@ export default function Classes(){
       <h2 className="text-2xl font-semibold mb-4">Our Classes</h2>
       <div className="grid md:grid-cols-3 gap-4">
         {sample.map((c, i)=> (
-          <ClassCard key={i} {...c} />
+          <ClassCard
+            key={i}
+            {...c}
+            className="animate-fade-up transform transition-shadow hover:shadow-lg hover:scale-[1.02]"
+            style={{ animationDelay: `${i * 100}ms` }}
+          />
         ))}
       </div>
     </div>

@@ -6,6 +6,7 @@ import Home from './pages/Home'
 import About from './pages/About'
 import Classes from './pages/Classes'
 import Teachers from './pages/Teachers'
+import Opportunities from './pages/Opportunities'
 import Contact from './pages/Contact'
 
 export default function App(){
@@ -18,6 +19,7 @@ export default function App(){
           <Route path="/about" element={<About/>} />
           <Route path="/classes" element={<Classes/>} />
           <Route path="/teachers" element={<Teachers/>} />
+          <Route path="/opportunities" element={<Opportunities/>} />
           <Route path="/contact" element={<Contact/>} />
         </Routes>
       </main>
