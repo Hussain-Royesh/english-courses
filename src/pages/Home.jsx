@@ -6,8 +6,8 @@ import TeacherCard from '../components/TeacherCard'
 
 export default function Home(){
   return (
-    <div className="space-y-8">
-      <section className="bg-gradient-to-r from-blue-50 to-white rounded-lg p-8 shadow">
+    <div className="space-y-8 animate-page-fade">
+      <section className="bg-gradient-to-r from-blue-50 to-white rounded-lg p-8 shadow animate-fade-up" style={{animationDelay: '80ms'}}>
         <h1 className="text-3xl md:text-4xl font-bold">Learn English with confidence</h1>
         <p className="mt-2 text-gray-600">Small classes, expert teachers, practical English for everyday life.</p>
         <div className="mt-4">

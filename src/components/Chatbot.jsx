@@ -54,7 +54,7 @@ export default function Chatbot(){
       </div>
 
       {open && (
-        <div className="fixed bottom-20 right-6 w-80 md:w-96 bg-white border rounded-lg shadow-lg z-50 flex flex-col">
+          <div className="fixed bottom-20 right-6 w-80 md:w-96 bg-white border rounded-lg shadow-lg z-50 flex flex-col animate-slide-up" style={{animationDelay: '60ms'}}>
           <div className="px-4 py-3 border-b flex items-center justify-between">
             <strong>Course Assistant</strong>
             <button onClick={()=>setOpen(false)} className="text-sm text-gray-500">✕</button>

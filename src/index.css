@@ -26,3 +26,65 @@ body {
   animation: fadeUp 400ms cubic-bezier(.2,.9,.3,1) both;
   will-change: transform, opacity;
 }
+
+/* Motion tokens */
+:root {
+  --motion-fast: 150ms;
+  --motion-normal: 400ms;
+  --motion-slow: 700ms;
+  --motion-ease: cubic-bezier(.2,.9,.3,1);
+}
+
+/* slide down for nav */
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.animate-slide-down {
+  animation: slideDown var(--motion-normal) var(--motion-ease) both;
+}
+
+/* slide up for panels */
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.animate-slide-up {
+  animation: slideUp var(--motion-normal) var(--motion-ease) both;
+}
+
+/* page fade (slower subtle fade) */
+@keyframes pageFade {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.animate-page-fade {
+  animation: pageFade var(--motion-normal) var(--motion-ease) both;
+}
+
+/* shimmer for skeletons */
+@keyframes shimmer {
+  0% { background-position: -200% 0 }
+  100% { background-position: 200% 0 }
+}
+.shimmer {
+  /* base color plus moving highlight on top for a shimmer effect */
+  background-color: #e5e7eb; /* tailwind gray-200 */
+  background-image: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.6) 50%, rgba(255,255,255,0) 100%);
+  background-size: 200% 100%;
+  background-repeat: no-repeat;
+  background-position: 0 0;
+  animation: shimmer 1.2s linear infinite;
+}
+
+/* Respect user reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-up,
+  .animate-slide-down,
+  .animate-slide-up,
+  .animate-page-fade,
+  .shimmer {
+    animation: none !important;
+    transform: none !important;
+  }
+}

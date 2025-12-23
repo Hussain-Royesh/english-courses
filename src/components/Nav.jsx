@@ -12,7 +12,7 @@ const Link = ({to, children}) => (
 
 export default function Nav(){
   return (
-    <header className="bg-white shadow">
+    <header className="bg-white shadow animate-slide-down">
       <div className="container mx-auto px-4 py-4 flex items-center justify-between">
         <div className="text-xl font-bold text-blue-600">English Courses</div>
         <nav className="space-x-2 hidden md:flex">
